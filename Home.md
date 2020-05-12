@@ -44,12 +44,12 @@ Our constituion guides all of the action that we take as a business and as a dev
     </td>
     <td>
       <p align="center">
-If you wish to install Bliinx in your company, this is the guide that will bring you through the easy steps to do so.
+If you wish to install Bliinx in your company, this guide will bring you through the easy steps to do so.
       </p>
     </td>
     <td>
       <p align="center">
-If you want to know more about our technology, how it will impact your company's infrastructure and how your data is taken care of, you will have all the information you need there.
+If you want to know more about how Bliinx will impact your company and how your data is taken care of.
       <p align="center">
     </td>
   </tr>
