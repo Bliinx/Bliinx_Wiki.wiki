@@ -9,9 +9,9 @@ Welcome to our <b>Bliinx</b> Wiki, dedicated to our ground-breaking solution tha
 
 <table>
   <tr>
-    <th>Our Constitution</th>
-    <th>Setup Guide</th>
-    <th>Technical Documentation</th>
+    <th>[Constitution](https://github.com/Bliinx/Bliinx_Wiki/wiki/Constitution)</th>
+    <th>[Setup Guide](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide)</th>
+    <th>[Technical Documentation](https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation)</th>
   </tr>
   <tr>
     <td>
