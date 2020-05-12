@@ -16,17 +16,23 @@ Welcome to our <b>Bliinx</b> Wiki, dedicated to our ground-breaking solution tha
   <tr>
     <td>
       <p align="center">
-        <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/book.png">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Constitution">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/book.png">
+        </a>
       </p>
     </td>
     <td>
       <p align="center">
-        <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/wrench.png">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/wrench.png">
+        </a>
       </p>
     </td>
     <td>
       <p align="center">
-        <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/curly-brackets.png">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/curly-brackets.png">
+        </a>
       </p>
     </td>
   </tr>
