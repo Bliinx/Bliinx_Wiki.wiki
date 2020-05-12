@@ -39,12 +39,12 @@ Welcome to our <b>Bliinx</b> Wiki, dedicated to our ground-breaking solution tha
   <tr>
     <td>
       <p align="center">
-Our constituion guides all of the action that we take as a business and as a developpement team. If you want to understand why we take the decision we do or if you want to get a better picture of us as a company, make sure to read it.
+Our constituion guides all of the action that we take as a business and as a developpement team.
       </p>
     </td>
     <td>
       <p align="center">
-If you wish to install Bliinx in your company, this is the guide that will bring you through the easy steps to do so. If you feel like this guide is no thourough enough, you can always contact us to have more information.
+If you wish to install Bliinx in your company, this is the guide that will bring you through the easy steps to do so.
       </p>
     </td>
     <td>
