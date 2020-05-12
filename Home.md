@@ -1,6 +1,6 @@
 # Welcome
 <p align="center">
-  <img width="250" height="250" rc="https://raw.githubusercontent.com/Bliinx/Bliinx_Wiki/master/img/Bliinx_Yoga%20v2.png"><br>
+  <img width="250" height="250" src="https://raw.githubusercontent.com/Bliinx/Bliinx_Wiki/master/img/Bliinx_Yoga%20v2.png"><br>
 Welcome to our <b>Bliinx</b> Wiki, dedicated to our ground-breaking solution that helps companies increase, optimize, and nurture their business relationship. Here you can find most of our technical information, including the principles that guide every line of code that is being written.
 </p>
 
@@ -15,10 +15,20 @@ Welcome to our <b>Bliinx</b> Wiki, dedicated to our ground-breaking solution tha
   </tr>
   <tr>
     <td>
-  <img width="250" height="250" rc="https://raw.githubusercontent.com/Bliinx/Bliinx_Wiki/master/img/Bliinx_Yoga%20v2.png">
+      <p align="center">
+        <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/book.png">
+      </p>
     </td>
-    <td></td>
-    <td></td>
+    <td>
+      <p align="center">
+        <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/wrench.png">
+      </p>
+    </td>
+    <td>
+      <p align="center">
+        <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/curly-brackets.png">
+      </p>
+    </td>
   </tr>
   <tr>
     <td>Our constituion guides all of the action that we take as a business and as a developpement team. If you want to understand why we take the decision we do or if you want to get a better picture of us as a company, make sure to read it.</td>
