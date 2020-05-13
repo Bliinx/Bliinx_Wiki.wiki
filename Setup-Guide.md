@@ -17,8 +17,14 @@ In order to install Bliinx on your environment, you need will need a user with O
 7. In the pane that open on the right side, click _Next_; 
 8. Now select the _Upload custom apps_ option; 
 9. Select the _I have a URL for the manifest file_ option, then put `https://bliinx.azurewebsites.net/manifest.xml` as the URL (and keep the `https://`, even though office has a placeholder for it);
-10. Finally, select _Everyone_ to enable all users to use Bliinx, and then select _Available_ to allow the users to install the extension by themselves, as we onboard your users.
+10. Finally, select _Everyone_ to enable all users to use Bliinx, and then select _Available_ to allow the users to install the extension by themselves, as we onboard your users;
+11. You can now click on _Deploy_.
 
-## Enabling Bliinx on Azure (optional)
+## Enable Permissions for Bliinx
+After the installation, it will take a maximum of 12 hours to deploy Bliinx to the organization. Once this is done, there are two different options to enable the permissions:
+
+### 1. Enable Bliinx via the administrator login
+
+### 2. Enable Bliinx via the _Azure Portal_
 
 ## Installation of Bliinx by the users
