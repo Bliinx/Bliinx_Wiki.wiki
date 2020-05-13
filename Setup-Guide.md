@@ -5,9 +5,19 @@ In order to install Bliinx, you need to ensure that those requirements are met f
 * An Outlook 365 Business Premium subscription is required;
 * Users that want the extension needs to be on the 365 Business Premium Subscription;
 * Someone with Outlook administrator permissions needs to be available to install Bliinx;
-* Someone with Azure administrator permissions is highly suggested if you experience problems with Bliinx permissions. 
+* Someone with Azure administrator permissions is highly suggested if you experience problems with permissions. 
 
 ## Installation in your environment
+In order to install Bliinx on your environment, you need will need a user with Outlook administrator permissions to do the following steps. If you can go to [this Office website](https://admin.microsoft.com/AdminPortal/Home#/Settings/AddIns), then you can skip step 1 to 5.
+1. Go to the [Office website](https://www.office.com);
+2. Click on the _Admin_ button located at the end of the application list; 
+3. On the left side of the page, in the menu, click on _Settings_. If the option is not available, click on _Show All_ and it should appear; 
+5. In the new options listed, click on _Add-ins_;
+6. Click on _Deploy Add-In_ that is in the top left portion of the page that appeared;
+7. In the pane that open on the right side, click _Next_; 
+8. Now select the _Upload custom apps_ option; 
+9. Select the _I have a URL for the manifest file_ option, then put _https://bliinx.azurewebsites.net/manifest.xml_ as the URL (and keep the _https://_, even though office has a placeholder for it);
+10. Ensuite, vous pouvez sélectionner les utilisateurs qui auront accès à l’application. Vous pouvez choisir entre l’ensemble de l’organisation ou un groupe d’utilisateurs spécifiques. Une fois que cela est fait, il y a 3 modes d’installation possibles, mais nous conseillons fortement la méthode par défaut, soit “Fixed”.
 
 ## Enabling Bliinx on Azure (optional)
 
