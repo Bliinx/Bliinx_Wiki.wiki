@@ -16,8 +16,8 @@ In order to install Bliinx on your environment, you need will need a user with O
 6. Click on _Deploy Add-In_ that is in the top left portion of the page that appeared;
 7. In the pane that open on the right side, click _Next_; 
 8. Now select the _Upload custom apps_ option; 
-9. Select the _I have a URL for the manifest file_ option, then put _https://bliinx.azurewebsites.net/manifest.xml_ as the URL (and keep the _https://_, even though office has a placeholder for it);
-10. Ensuite, vous pouvez sélectionner les utilisateurs qui auront accès à l’application. Vous pouvez choisir entre l’ensemble de l’organisation ou un groupe d’utilisateurs spécifiques. Une fois que cela est fait, il y a 3 modes d’installation possibles, mais nous conseillons fortement la méthode par défaut, soit “Fixed”.
+9. Select the _I have a URL for the manifest file_ option, then put `https://bliinx.azurewebsites.net/manifest.xml` as the URL (and keep the `https://`, even though office has a placeholder for it);
+10. Finally, select _Everyone_ to enable all users to use Bliinx, and then select _Available_ to allow the users to install the extension by themselves, as we onboard your users.
 
 ## Enabling Bliinx on Azure (optional)
 
