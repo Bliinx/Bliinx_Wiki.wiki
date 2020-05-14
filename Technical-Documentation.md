@@ -11,7 +11,7 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
   <tr>
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Stack">Database Stack</a></th>
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data">Stored Data</a></th>
-    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database Security">Database Security</a></th>
+    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Security">Database Security</a></th>
   </tr>
   <tr>
     <td>
