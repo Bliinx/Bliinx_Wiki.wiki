@@ -167,8 +167,64 @@ Using the Outlook API, we acquired all emails and events that the members of you
 
 ## Group Object
 ### Description
+Groups are a representation of a group of contacts, users, or both. There are several different types defined either by the user or by the type of acquisition.
+
 ### Where was it acquired
+There are two different ways to generate them, either by acquiring the organization's groups and synchronizing them or by user creations. 
+
 ### Data structure
+<table>
+  <tr>
+    <th>Field name</th>
+    <th>Type</th>
+    <th>Limitation</th>
+    <th>Description</th>
+    <th>Is required</th>
+  </tr>
+  <tr>
+    <td><code>id</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier for the contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>domain</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The domain to which organization this contact belongs to</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>displayName</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The name of the group</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>mail</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>An email address associated with the group, if the group was synchronize from Outlook</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>member_contact</code></td>
+    <td>string[]</td>
+    <td></td>
+    <td>A list of contacts' <code>id</code> that refers to the contacts contained</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>member_user</code></td>
+    <td>string[]</td>
+    <td></td>
+    <td>A list of users' <code>id</code> that refers to the users contained</td>
+    <td>No</td>
+  </tr>
+</table>
+
 ### Exemple
 
 ## User Object
