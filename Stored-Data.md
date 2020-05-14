@@ -8,7 +8,7 @@ Here is all the data structure of our database, with explanations on how and whe
 The contact object refers to anyone that your organization had an interaction with. This means that if anyone in your organization used their business email and interacted either by email or in a meeting with an individual, this or these individuals will be stored in our database.
 
 ### Where was it acquired
-Using the Outlook API, we acquired all emails and events that the members of your organizations were a part of, and we then synchronize every email address (and name if it was available at the time) that were a part of those interactions.
+Using the Outlook API, we acquired all emails and events that the members of your organizations were a part of, and we then synchronize every email address (and name if it was available at the time) that were a part of those interactions. Contacts can also be created by users.
 
 ### Data structure
 <table>
@@ -166,7 +166,25 @@ Using the Outlook API, we acquired all emails and events that the members of you
 </pre>
 
 ## Group Object
+### Description
+### Where was it acquired
+### Data structure
+### Exemple
+
 ## User Object
+### Description
+### Where was it acquired
+### Data structure
+### Exemple
+
 ## Email Object
+### Description
+### Where was it acquired
+### Data structure
+### Exemple
+
 ## Event Object
-## Conversation Object
+### Description
+### Where was it acquired
+### Data structure
+### Exemple
