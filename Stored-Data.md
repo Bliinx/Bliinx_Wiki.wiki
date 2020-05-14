@@ -94,9 +94,14 @@ Using the Outlook API, we acquired all emails and events that the members of you
   "domain": "bliinx.com",
   "emailAddress_business": "jean.attoyan@clientdomain.com",
   "emailAddress_personnal": "jean.attoyan@gmail.com",
-  "phone_business": "(555) 555-5555"
-  "phone_mobile": "(555) 555-5555"
-  "extension_business": "1234"
+  "phone_business": "(555) 555-5555",
+  "phone_mobile": "(555) 555-5555",
+  "extension_business": "1234",
+  "address_number": "1234",
+  "address_street": "Saint-Laurent",
+  "address_city": "Montréal",
+  "address_state": "Québec",
+  "address_country": "Canada",
   "timestamp_creation": 800596800000,
   "timestamp_edition": 800596800000,
 }
