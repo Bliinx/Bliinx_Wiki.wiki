@@ -1,4 +1,4 @@
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Home](https://github.com/Bliinx/Bliinx_Wiki/wiki)
   * [Tech Constitution](https://github.com/Bliinx/Bliinx_Wiki/wiki/Tech-Constitution)
   * [Setup Guide](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide)
     * [Pre-installation](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide#pre-installation)
