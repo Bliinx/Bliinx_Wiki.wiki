@@ -13,5 +13,4 @@
     * [User Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data#user-object)
     * [Email Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data#email-object)
     * [Event Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data#event-object)
-    * [Conversation Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data#conversation-object)
   * [Database Security](https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Security)
