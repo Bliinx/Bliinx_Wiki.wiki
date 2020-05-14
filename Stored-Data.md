@@ -97,7 +97,7 @@ Using the Outlook API, we acquired all emails and events that the members of you
   "phone_business": "(555) 555-5555",
   "phone_mobile": "(555) 555-5555",
   "extension_business": "1234",
-  "address_number": "1234",
+  "address_number": "123",
   "address_street": "Saint-Laurent",
   "address_city": "Montréal",
   "address_state": "Québec",
