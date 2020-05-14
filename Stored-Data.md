@@ -164,3 +164,9 @@ Using the Outlook API, we acquired all emails and events that the members of you
   "timestamp_edition": 800596800000,
 }
 </pre>
+
+## Group Object
+## User Object
+## Email Object
+## Event Object
+## Conversation Object
