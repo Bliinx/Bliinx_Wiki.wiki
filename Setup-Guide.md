@@ -28,5 +28,9 @@ After the installation, it will take a maximum of 12 hours to deploy Bliinx to t
 ### 2. Enable Bliinx via the **Azure Portal**
 1. Sign in to the [Azure Portal](https://portal.azure.com/) with a global administrator, application administrator, or cloud application administrator account, or as the assigned owner of the enterprise app;
 2. Select **Azure Active Directory**. In the left navigation menu, select **Enterprise applications**;
+3. Under the list of applications, click on **Bliinx**;
+4. On the left pane, click **Permissions**;
+5. On the page that opened, click on **Grant admin consent to Bliinx**;
+6. On the page that just popped up, log in on your administrator account, and accept the permissions.
 
 ## Installation of Bliinx by the users
