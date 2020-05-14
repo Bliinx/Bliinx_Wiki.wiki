@@ -5,4 +5,4 @@
     * [Installation in your environment](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide#installation-in-your-environment)
     * [Enable Permissions for Bliinx](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide#enable-permissions-for-bliinx)
     * [Installation of Bliinx by the users](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide#installation-of-bliinx-by-the-users)
-  * [Installation of Bliinx by the users](https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation)
+  * [Technical Documentation](https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation)
