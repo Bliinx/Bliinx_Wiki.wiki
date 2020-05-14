@@ -49,3 +49,10 @@ There are two possibilities, you can either install Bliinx via the Outlook websi
 5. On the new pop up that opened, on the left pane, click on **Admin-managed**;
 6. Under the Bliinx card, click on **Add**;
 7. Bliinx should now be on the top pane when an email or event is selected.
+
+### 2. Install Bliinx via the Outlook application
+1. Open the Outlook application with your business account;
+2. On the list of options at the top of the application, there should be **Get Add-ins**;
+3. On the new pop up that opened, on the left pane, click on **Admin-managed**;
+4. Under the Bliinx card, click on **Add**;
+5. Bliinx should now be on the top pane when an email or event is selected.
