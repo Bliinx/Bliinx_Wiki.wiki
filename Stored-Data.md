@@ -17,29 +17,55 @@ Using the Outlook API, we acquired all emails and events that the members of you
     <th>Type</th>
     <th>Limitation</th>
     <th>Description</th>
+    <th>Is required</th>
   </tr>
   <tr>
     <td><b>firstname</b></td>
     <td>string</td>
-    <td>64 characters</td>
+    <td>64 characters max</td>
     <td>The firstname of said contact</td>
+    <td>Not required</td>
   </tr>
   <tr>
     <td><b>lastname</b></td>
     <td>string</td>
-    <td>64 characters</td>
+    <td>64 characters max</td>
     <td>The lastname of said contact</td>
+    <td>Not required</td>
+  </tr>
+  <tr>
+    <td><b>domain</b></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The domain to which organization this contact belongs to</td>
+    <td>Required</td>
+  </tr>
+  <tr>
+    <td><b>email_business</b></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The business email of said contact</td>
+    <td>Required</td>
+  </tr>
+  <tr>
+    <td><b>email_personnal</b></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The personnal email of said contact</td>
+    <td>Not required</td>
   </tr>
   <tr>
     <td><b>timestamp_creation</b></td>
     <td>number</td>
     <td></td>
     <td>Amount of miliseconds since 1970 until the last edition of said contact</td>
+    <td>Required</td>
   </tr>
   <tr>
     <td><b>timestamp_edition</b></td>
     <td>number</td>
     <td></td>
     <td>Amount of miliseconds since 1970 until the creation of said contact</td>
+    <td>Required</td>
   </tr>
 </table>
