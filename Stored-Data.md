@@ -27,6 +27,13 @@ Using the Outlook API, we acquired all emails and events that the members of you
     <td>Yes</td>
   </tr>
   <tr>
+    <td><b>ownerId</b></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier of the user that created said contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><b>firstname</b></td>
     <td>string</td>
     <td>64 characters max</td>
@@ -60,13 +67,6 @@ Using the Outlook API, we acquired all emails and events that the members of you
     <td>64 characters max</td>
     <td>The personnal email of said contact</td>
     <td>No</td>
-  </tr>
-  <tr>
-    <td><b>ownerId</b></td>
-    <td>string</td>
-    <td>8-4-4-4-12</td>
-    <td>The global unique identifier of the user that created said contact</td>
-    <td>Yes</td>
   </tr>
   <tr>
     <td><b>timestamp_creation</b></td>
