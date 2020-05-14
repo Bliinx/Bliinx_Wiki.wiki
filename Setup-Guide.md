@@ -24,7 +24,7 @@ In order to install Bliinx on your environment, you need will need a user with O
 After the installation, it will take a maximum of 12 hours to deploy Bliinx to the organization. Once this is done, there are two different options to enable the permissions:
 
 ### 1. Enable Bliinx via the administrator login
-1. Install **Bliinx** by following the [Installation of Bliinx by the users] (https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide#installation-of-bliinx-by-the-users) in Outlook on your administrator account;
+1. Install **Bliinx** by following the [Installation of Bliinx by the users](https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide#installation-of-bliinx-by-the-users) in Outlook on your administrator account;
 2. When Bliinx is opened, click on the *Sign In* button;
 3. Log in to your administrator account in the pop up that just appeared;
 4. Once prompted to give permissions to your organization, enabled it, and continue. Basic permissions should now be enabled for Bliinx in your organization.
