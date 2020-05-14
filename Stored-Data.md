@@ -69,6 +69,62 @@ Using the Outlook API, we acquired all emails and events that the members of you
     <td>No</td>
   </tr>
   <tr>
+    <td><code>phone_business</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The business phone of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>phone_personnal</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The mobile phone of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>extension_business</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>the extension of the business phone provided</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>address_number</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The number of the address of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>address_street</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The street of the address of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>address_city</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The city of the address of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>address_state</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The state of the address of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>address_country</code></td>
+    <td>string</td>
+    <td>32 characters max</td>
+    <td>The country of the address of the contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
     <td><code>timestamp_creation</code></td>
     <td>number</td>
     <td></td>
