@@ -16,21 +16,21 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
   <tr>
     <td>
       <p align="center">
-        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Constitution">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Stack">
           <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/stack.png">
         </a>
       </p>
     </td>
     <td>
       <p align="center">
-        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Store-Data">
           <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/cloud-database.png">
         </a>
       </p>
     </td>
     <td>
       <p align="center">
-        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Security">
           <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/security-checked.png">
         </a>
       </p>
