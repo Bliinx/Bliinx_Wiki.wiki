@@ -39,3 +39,13 @@ After the installation, it will take a maximum of 12 hours to deploy Bliinx to t
 6. On the page that just popped up, log in on your administrator account, and accept the permissions.
 
 ## Installation of Bliinx by the users
+There are two possibilities, you can either install Bliinx via the Outlook website or via the Outlook application.
+
+### 1. Install Bliinx via the Outlook website
+1. Go to the [Outlook website](https://outlook.office.com/mail/) and login to your business account;
+2. Click on any email and open it;
+3. In the email, right to the Object of the email, there should be a button with three dots (besides the **reply**, **reply all** and **forward** buttons). Click on it;
+4. At the bottom of the list, click on **Get Add-ins**;
+5. On the new pop up that opened, on the left pane, click on **Admin-managed**;
+6. Under the Bliinx card, click on **Add**;
+7. Bliinx should now be on the top pane when an email or event is selected.
