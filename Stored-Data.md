@@ -20,66 +20,84 @@ Using the Outlook API, we acquired all emails and events that the members of you
     <th>Is required</th>
   </tr>
   <tr>
-    <td><b>id</b></td>
+    <td><code>id</code></td>
     <td>string</td>
     <td>8-4-4-4-12</td>
     <td>The global unique identifier for the contact</td>
     <td>Yes</td>
   </tr>
   <tr>
-    <td><b>ownerId</b></td>
+    <td><code>ownerId</code></td>
     <td>string</td>
     <td>8-4-4-4-12</td>
     <td>The global unique identifier of the user that created said contact</td>
     <td>Yes</td>
   </tr>
   <tr>
-    <td><b>firstname</b></td>
+    <td><code>firstname</code></td>
     <td>string</td>
     <td>64 characters max</td>
     <td>The firstname of said contact</td>
     <td>No</td>
   </tr>
   <tr>
-    <td><b>lastname</b></td>
+    <td><code>lastname</code></td>
     <td>string</td>
     <td>64 characters max</td>
     <td>The lastname of said contact</td>
     <td>No</td>
   </tr>
   <tr>
-    <td><b>domain</b></td>
+    <td><code>domain</code></td>
     <td>string</td>
     <td>64 characters max</td>
     <td>The domain to which organization this contact belongs to</td>
     <td>Yes</td>
   </tr>
   <tr>
-    <td><b>email_business</b></td>
+    <td><code>emailAddress_business</code></td>
     <td>string</td>
     <td>64 characters max</td>
     <td>The business email of said contact</td>
     <td>Yes</td>
   </tr>
   <tr>
-    <td><b>email_personnal</b></td>
+    <td><code>emailAddress_personnal</code></td>
     <td>string</td>
     <td>64 characters max</td>
     <td>The personnal email of said contact</td>
     <td>No</td>
   </tr>
   <tr>
-    <td><b>timestamp_creation</b></td>
+    <td><code>timestamp_creation</code></td>
     <td>number</td>
     <td></td>
     <td>Amount of miliseconds since 1970 until the last edition of said contact</td>
     <td>Yes</td>
   </tr>
   <tr>
-    <td><b>timestamp_edition</b></td>
+    <td><code>timestamp_edition</code></td>
     <td>number</td>
     <td></td>
     <td>Amount of miliseconds since 1970 until the creation of said contact</td>
     <td>Yes</td>
   </tr>
 </table>
+
+### Exemple
+<pre>
+{
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "ownerId": "234e4567-e89b-12d3-a456-426652340000",
+  "firstname": "Jean",
+  "lastname": "Attoyan",
+  "domain": "bliinx.com",
+  "emailAddress_business": "jean.attoyan@clientdomain.com",
+  "emailAddress_personnal": "jean.attoyan@gmail.com",
+  "phone_business": "(555) 555-5555"
+  "phone_mobile": "(555) 555-5555"
+  "extension_business": "1234"
+  "timestamp_creation": 800596800000,
+  "timestamp_edition": 800596800000,
+}
+</pre>
