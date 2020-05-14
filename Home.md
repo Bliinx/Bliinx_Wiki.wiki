@@ -8,7 +8,7 @@ Welcome to our <b>Bliinx</b> Wiki, dedicated to our ground-breaking solution tha
 
 <table>
   <tr>
-    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical ">Tech Constitution</a></th>
+    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical">Tech Constitution</a></th>
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide">Setup Guide</a></th>
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation">Technical Documentation</a></th>
   </tr>
