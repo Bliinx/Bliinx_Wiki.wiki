@@ -39,17 +39,17 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
   <tr>
     <td>
       <p align="center">
-More about our database technology (under construction)
+More about our database technology that powers Bliinx (under construction)
       </p>
     </td>
     <td>
       <p align="center">
-More about your data that we store (under construction)
+For any information about the data we stored (under construction)
       </p>
     </td>
     <td>
       <p align="center">
-More about the security of our app (under construction)
+The security that ensure your data's safety (under construction)
       <p align="center">
     </td>
   </tr>
