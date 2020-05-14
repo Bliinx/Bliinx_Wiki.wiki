@@ -8,4 +8,8 @@
 * [Technical Documentation](https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation)
   * [Database Stack](https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Stack)
   * [Stored Data](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data)
+    * [Contact Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data)
+    * [Email Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data)
+    * [Event Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data)
+    * [Group Object](https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data)
   * [Database Security](https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Security)
