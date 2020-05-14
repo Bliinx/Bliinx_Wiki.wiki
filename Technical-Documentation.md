@@ -9,29 +9,29 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
 
 <table>
   <tr>
-    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Tech-Constitution">Tech Constitution</a></th>
-    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide">Setup Guide</a></th>
-    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation">Technical Documentation</a></th>
+    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Stack">Database Stack</a></th>
+    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data">Stored Data</a></th>
+    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database Security">Database Security</a></th>
   </tr>
   <tr>
     <td>
       <p align="center">
         <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Constitution">
-          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/book.png">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/stack.png">
         </a>
       </p>
     </td>
     <td>
       <p align="center">
         <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Setup-Guide">
-          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/wrench.png">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/cloud-database.png">
         </a>
       </p>
     </td>
     <td>
       <p align="center">
         <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Technical-Documentation">
-          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/curly-brackets.png">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/security-checked.png">
         </a>
       </p>
     </td>
@@ -39,17 +39,17 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
   <tr>
     <td>
       <p align="center">
-Our constituion guides all of the action that we take as a business and as a developpement team.
+More about our database technology (under construction)
       </p>
     </td>
     <td>
       <p align="center">
-If you wish to install Bliinx in your company, this guide will bring you through the easy steps to do so.
+More about your data that we store (under construction)
       </p>
     </td>
     <td>
       <p align="center">
-If you want to know more about how Bliinx will impact your company and how your data is taken care of.
+More about the security of our app (under construction)
       <p align="center">
     </td>
   </tr>
