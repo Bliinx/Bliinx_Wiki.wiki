@@ -153,7 +153,7 @@ Using the Outlook API, we acquired all emails and events that the members of you
   "emailAddress_business": "jean.attoyan@someclientcompany.com",
   "emailAddress_personnal": "jean.attoyan@someclientcompany.com",
   "phone_business": "(555) 555-5555",
-  "phone_mobile": "(555) 555-5555",
+  "phone_mobile": "(444) 444-4444",
   "extension_business": "1234",
   "address_number": "123",
   "address_street": "Saint-Laurent",
