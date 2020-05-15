@@ -301,9 +301,137 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
 
 ## User Object
 ### Description
+The users are the member of an organization that used a Bliinx subscription.
+
 ### Where was it acquired
+There are two ways of acquisition. The first would be through login, where a user would sync his Outlook account to our Bliinx application. The second way would be by scanning a user's inbox and finding a recipient that would have the same domain (thus making this recipient an unactivated user until he logs in).
+
 ### Why was it acquired
+It was acquired in order to acquire all the information needed for the app to show interactions, to track the users' behavior, and understand where they get the value from Bliinx and to show them as colleagues in their organization's environment.
+
 ### Data structure
+<table>
+  <tr>
+    <th>Field name</th>
+    <th>Type</th>
+    <th>Limitation</th>
+    <th>Description</th>
+    <th>Is required</th>
+  </tr>
+  <tr>
+    <td><code>id</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier for the contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>domain</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The domain to which organization this contact belongs to</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>firstname</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The firstname of said contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>lastname</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The lastname of said contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>emailAddress</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The business email of said contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>jobTitle</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The position of the user in the organization</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>jobTitle</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The position of the user in the organization</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>isActivated</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>If the user has logged in or not (<code>true</code> if he has, <code>false</code> if he didn't)</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_sync_inbox_earliest</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Date of the earliest item we synchronize in the user's inbox since 1970.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_sync_inbox_latest</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Date of the latest item we synchronize in the user's inbox since 1970.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_sync_sent_earliest</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Date of the earliest item we synchronize in the user's sent emails since 1970.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_sync_sent_latest</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Date of the latest item we synchronize in the user's sent emails since 1970.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_sync_calendar_earliest</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Date of the earliest item we synchronize in the user's calendar since 1970.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_sync_calendar_latest</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Date of the latest item we synchronize in the user's calendar since 1970.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_creation</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of miliseconds since 1970 until the creation of said contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_edition</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of miliseconds since 1970 until the last edition of said contact</td>
+    <td>Yes</td>
+  </tr>
+</table>
+
 ### Exemple
 
 ## Email Object
