@@ -37,6 +37,13 @@ In addition to showing the interactions of the contacts, our goal is also to pro
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>lastEditorId</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier of the user that last edited said contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>firstname</code></td>
     <td>string</td>
     <td>64 characters max</td>
@@ -148,6 +155,7 @@ In addition to showing the interactions of the contacts, our goal is also to pro
 {
   "id": "123e4567-e89b-12d3-a456-426652340000",
   "ownerId": "234e4567-e89b-12d3-a456-426652340000",
+  "lastEditorId": "567e4567-e89b-12d3-a456-426652340000",
   "domain": "my.organization.com",
   "firstname": "Jean",
   "lastname": "Attoyan",
@@ -195,6 +203,20 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>ownerId</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier of the user that created said group</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>lastEditorId</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier of the user that last edited said group</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>domain</code></td>
     <td>string</td>
     <td>64 characters max</td>
@@ -229,9 +251,45 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
     <td>A list of users' <code>id</code> that refers to the users contained</td>
     <td>No</td>
   </tr>
+  <tr>
+    <td><code>timestamp_creation</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of miliseconds since 1970 until the last edition of said contact</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>timestamp_edition</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of miliseconds since 1970 until the creation of said contact</td>
+    <td>Yes</td>
+  </tr>
 </table>
 
 ### Exemple
+<pre>
+{
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "ownerId": "234e4567-e89b-12d3-a456-426652340000",
+  "lastEditorId": "567e4567-e89b-12d3-a456-426652340000",
+  "domain": "my.organization.com",
+  "displayName": "Super Group",
+  "mail": "super.group@my.organization.com",
+  "member_contact": [
+    "123e4567-e89b-12d3-a456-426652340000",
+    "456e4567-e89b-12d3-a456-426652340000",
+    "789e4567-e89b-12d3-a456-426652340000"
+  ],
+  "member_user": [
+    "123e1234-e89b-12d3-a456-426652340000",
+    "456e5678-e89b-12d3-a456-426652340000",
+    "789e9012-e89b-12d3-a456-426652340000"
+  ],
+  "timestamp_creation": 800596800000,
+  "timestamp_edition": 800596800000,
+}
+</pre>
 
 ## User Object
 ### Description
