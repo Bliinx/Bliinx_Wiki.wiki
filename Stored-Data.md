@@ -231,6 +231,13 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>type</code></td>
+    <td>string</td>
+    <td>64 characters max - either <code>project</code>, <code>list</code>, <code>team</code> or <code>outlook</code></td>
+    <td>The type of the group</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>mail</code></td>
     <td>string</td>
     <td>64 characters max</td>
@@ -275,6 +282,7 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
   "lastEditorId": "567e4567-e89b-12d3-a456-426652340000",
   "domain": "my.organization.com",
   "displayName": "Super Group",
+  "type": "project",
   "mail": "super.group@my.organization.com",
   "member_contact": [
     "123e4567-e89b-12d3-a456-426652340000",
@@ -294,17 +302,20 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
 ## User Object
 ### Description
 ### Where was it acquired
+### Why was it acquired
 ### Data structure
 ### Exemple
 
 ## Email Object
 ### Description
 ### Where was it acquired
+### Why was it acquired
 ### Data structure
 ### Exemple
 
 ## Event Object
 ### Description
 ### Where was it acquired
+### Why was it acquired
 ### Data structure
 ### Exemple
