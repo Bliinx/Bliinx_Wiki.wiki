@@ -8,7 +8,10 @@ Here is all the data structure of our database, with explanations on how and whe
 The contact object refers to anyone that your organization had an interaction with. This means that if anyone in your organization used their business email and interacted either by email or in a meeting with an individual, this or these individuals will be stored in our database.
 
 ### Where was it acquired
-Using the Outlook API, we acquired all emails and events that the members of your organizations were a part of, and we then synchronize every email address (and name if it was available at the time) that were a part of those interactions. Contacts can also be created by users.
+Using the Outlook API, we acquired all emails and events that the members of your organizations were a part of, and we then synchronize every email address (and name if it was available at the time) that were a part of those interactions. A second possible synchronization is the one from the Outlook contacts API (any contacts created by a user in Outlook). Contacts can also be created by users.
+
+### Why was it acquired
+In addition to showing the interactions of the contacts, our goal is also to provide intelligence on a per-contact basis. In order to provide this intelligence, we need as much information as possible on the different sources of interactions.
 
 ### Data structure
 <table>
@@ -171,6 +174,9 @@ Groups are a representation of a group of contacts, users, or both. There are se
 
 ### Where was it acquired
 There are two different ways to generate them, either by acquiring the organization's groups and synchronizing them or by user creations. 
+
+### Why was it acquired
+Some emails that are sent to a group of contacts are sent to a group, which is by itself an email. We need to retrieve all those emails related to a group email in order to understand which individuals in a network was targeted by a group email. Furthermore, our users have told us several times that seeing interactions between an individual and a group of contacts (whoever it may be in that group) would be extremely valuable.
 
 ### Data structure
 <table>
