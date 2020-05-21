@@ -336,6 +336,13 @@ We get it to synchronize any new events, or past events if the company decides t
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>isSyncRequired</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>Tracked variable for scheduled synchronization</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>calendarNextPageURL</code></td>
     <td>string</td>
     <td>URL format</td>
@@ -347,6 +354,13 @@ We get it to synchronize any new events, or past events if the company decides t
     <td>number</td>
     <td></td>
     <td>Amount of milliseconds since 1970 until the first event sync in the calendar</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>latestEventSync</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of milliseconds since 1970 until the last event sync in the targeted mailbox</td>
     <td>Yes</td>
   </tr>
   <tr>
@@ -363,8 +377,10 @@ We get it to synchronize any new events, or past events if the company decides t
 {
   "id": "123e4567-e89b-12d3-a456-426652340000",
   "outlookId": "AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
+  "isSyncRequired": false,
   "calendarNextPageURL": "https://graph.microsoft.com/v1.0/me/calendars/AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=/events?$top=20&$skip=20",
   "earliestEventSync": 800596800000,
+  "latestEventSync": 800596800000,
   "usersSubscribed": [
     "456e4567-e89b-12d3-a456-426652340000",
     "789e4567-e89b-12d3-a456-426652340000"
@@ -407,10 +423,24 @@ We get it to synchronize any new emails, or past emails if the company decides t
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>isSyncRequired</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>Tracked variable for scheduled synchronization</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>earliestEmailSync</code></td>
     <td>number</td>
     <td></td>
     <td>Amount of milliseconds since 1970 until the first email sync in the targeted mailbox</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>latestEmailSync</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of milliseconds since 1970 until the last email sync in the targeted mailbox</td>
     <td>Yes</td>
   </tr>
   <tr>
@@ -427,7 +457,9 @@ We get it to synchronize any new emails, or past emails if the company decides t
 {
   "id": "123e4567-e89b-12d3-a456-426652340000",
   "name": "inbox",
+  "isSyncRequired": true,
   "earliestEmailSync": 800596800000,
+  "latestEmailSync": 800596800000,
   "usersSubscribed": [
     "456e4567-e89b-12d3-a456-426652340000",
     "789e4567-e89b-12d3-a456-426652340000"
