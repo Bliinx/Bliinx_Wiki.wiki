@@ -707,19 +707,33 @@ It was acquired to show the users interactions and provide business intelligence
 
 ### Exemple
 <pre>
+{
   "id": "123e4567-e89b-12d3-a456-426652340000",
   "domain": "my.company.domain.com",
   "outlookId": "AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
-  "subject": "Super email from your colleague"
-  "from": "your.colleague@your.company.domain.com
-  "to": "
-  "cc": "
-  "bcc": "
-  "members": "
-  "conversationId": "
-  "hasAttachements": "
-  "importance": "
-  "sendDateTime": "
+  "subject": "Super email from your colleague",
+  "from": "your.first.colleague@your.company.domain.com",
+  "to": [
+    "your.second.colleague@your.company.domain.com"
+  ],
+  "cc": [
+    "your.boss@your.company.domain.com"
+  ],
+  "bcc": [
+    "your.first.client@client.company.domain.com",
+    "your.second.client@client.company.domain.com"
+  ],
+  "members": [
+    "your.first.colleague@your.company.domain.com",
+    "your.second.colleague@your.company.domain.com",
+    "your.first.client@client.company.domain.com",
+    "your.second.client@client.company.domain.com"
+  ]
+  "conversationId": "BBMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
+  "hasAttachements": true,
+  "importance": "high",
+  "sendDateTime": 800596800000
+}
 </pre>
 
 ## Event Object
