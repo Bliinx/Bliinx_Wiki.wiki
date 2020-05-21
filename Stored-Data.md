@@ -3,6 +3,7 @@
 Here is all the data structure of our database, with explanations on how and where we got the information in the first place. For every field, there is also a justification for why we store it.
 </p>
 
+
 ## Contact Object
 ### Description
 The contact object refers to anyone that your organization had an interaction with. This means that if anyone in your organization used their business email and interacted either by email or in a meeting with an individual, this or these individuals will be stored in our database.
@@ -176,6 +177,7 @@ In addition to showing the interactions of the contacts, our goal is also to pro
 }
 </pre>
 
+
 ## Group Object
 ### Description
 Groups are a representation of a group of contacts, users, or both. There are several different types defined either by the user or by the type of acquisition.
@@ -298,6 +300,78 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
   "timestamp_edition": 800596800000,
 }
 </pre>
+
+
+## Calendar Object
+### Description
+This data is used to track the different times of synchronization (earliest and latest item sync) to ensure that we always have all the required event data of our users.
+
+### Where was it acquired
+Builtin Bliinx via our own synchronization method, and using the calendars names/id given by the user's environment.
+
+### Why was it acquired
+We get it to synchronize any new events, or past events if the company decides to increase the time frame in which it whiches to have their interactions.
+
+### Data structure
+<table>
+  <tr>
+    <th>Field name</th>
+    <th>Type</th>
+    <th>Limitation</th>
+    <th>Description</th>
+    <th>Is required</th>
+  </tr>
+  <tr>
+    <td><code>id</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier for the calendar in Bliinx</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>outlookId</code></td>
+    <td>string</td>
+    <td>outlook Id</td>
+    <td>The global unique identifier for the calendar in Outlook</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>calendarNextPageURL</code></td>
+    <td>string</td>
+    <td>URL format</td>
+    <td>The URL of the next calendar items we're trying to obtain</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>earliestEventSync</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of milliseconds since 1970 until the first event sync in the calendar</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>usersSubscribed</code></td>
+    <td>string[]</td>
+    <td>Size or array > 0</td>
+    <td><code>id</code> of users that have access to said calendar for the synchronization.</td>
+    <td>Yes</td>
+  </tr>
+</table>
+
+### Exemple
+<pre>
+{
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "outlookId": "AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
+  "calendarNextPageURL": "https://graph.microsoft.com/v1.0/me/calendars/AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=/events?$top=20&$skip=20",
+  "earliestEventSync": 800596800000,
+  "usersSubscribed": [
+    "456e4567-e89b-12d3-a456-426652340000",
+    "789e4567-e89b-12d3-a456-426652340000"
+  ]
+}
+</pre>
+
 
 ## User Object
 ### Description
@@ -434,12 +508,14 @@ It was acquired in order to acquire all the information needed for the app to sh
 
 ### Exemple
 
+
 ## Email Object
 ### Description
 ### Where was it acquired
 ### Why was it acquired
 ### Data structure
 ### Exemple
+
 
 ## Event Object
 ### Description
