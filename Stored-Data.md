@@ -521,6 +521,19 @@ It was acquired in order to acquire all the information needed for the app to sh
 </table>
 
 ### Exemple
+<pre>
+{
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "domain": "my.company.domain.com",
+  "firstname": "Jean",
+  "lastname": "Attoyan",
+  "emailAddress": "jean.attoyan@my.company.domain.com"
+  "jobTitle": "CEO",
+  "isActivated": true,
+  "timestamp_creation": 800596800000,
+  "timestamp_edition": 800596800000
+}
+</pre>
 
 
 ## Email Object
