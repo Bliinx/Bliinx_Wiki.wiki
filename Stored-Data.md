@@ -280,6 +280,7 @@ Some emails that are sent to a group of contacts are sent to a group, which is b
 <pre>
 {
   "id": "123e4567-e89b-12d3-a456-426652340000",
+  "domain": "your.company.domain.com"
   "ownerId": "234e4567-e89b-12d3-a456-426652340000",
   "lastEditorId": "567e4567-e89b-12d3-a456-426652340000",
   "domain": "my.organization.com",
@@ -329,9 +330,16 @@ We get it to synchronize any new events, or past events if the company decides t
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>domain</code></td>
+    <td>string</td>
+    <td>64 char</td>
+    <td>The domain to which the mailbox belongs</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>outlookId</code></td>
     <td>string</td>
-    <td>outlook Id</td>
+    <td>Outlook Id</td>
     <td>The global unique identifier for the calendar in Outlook</td>
     <td>Yes</td>
   </tr>
@@ -376,6 +384,7 @@ We get it to synchronize any new events, or past events if the company decides t
 <pre>
 {
   "id": "123e4567-e89b-12d3-a456-426652340000",
+  "domain": "your.company.domain.com"
   "outlookId": "AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
   "isSyncRequired": false,
   "calendarNextPageURL": "https://graph.microsoft.com/v1.0/me/calendars/AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=/events?$top=20&$skip=20",
@@ -413,6 +422,13 @@ We get it to synchronize any new emails, or past emails if the company decides t
     <td>string</td>
     <td>8-4-4-4-12</td>
     <td>The global unique identifier for the mailbox in Bliinx</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>domain</code></td>
+    <td>string</td>
+    <td>64 char</td>
+    <td>The domain to which the mailbox belongs</td>
     <td>Yes</td>
   </tr>
   <tr>
@@ -456,6 +472,7 @@ We get it to synchronize any new emails, or past emails if the company decides t
 <pre>
 {
   "id": "123e4567-e89b-12d3-a456-426652340000",
+  "domain": "your.company.domain.com",
   "name": "inbox",
   "isSyncRequired": true,
   "earliestEmailSync": 800596800000,
@@ -578,11 +595,132 @@ It was acquired in order to acquire all the information needed for the app to sh
 
 ## Email Object
 ### Description
-### Where was it acquired
-### Why was it acquired
-### Data structure
-### Exemple
+The email object contains all the required information to provide the user with the interaction information without providing too much information.
 
+### Where was it acquired
+From the organization Outlook Exchange of the users that logged in at least once.
+
+### Why was it acquired
+It was acquired to show the users interactions and provide business intelligence for the company
+
+### Data structure
+<table>
+  <tr>
+    <th>Field name</th>
+    <th>Type</th>
+    <th>Limitation</th>
+    <th>Description</th>
+    <th>Is required</th>
+  </tr>
+  <tr>
+    <td><code>id</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier for the email</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>domain</code></td>
+    <td>string</td>
+    <td>64 char</td>
+    <td>The domain to which the conversation belongs</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>outlookId</code></td>
+    <td>string</td>
+    <td>Outlook Id</td>
+    <td>The id of the email in outlook</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>subject</code></td>
+    <td>string</td>
+    <td>128 char maximum</td>
+    <td>The text subject of the email</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>from</code></td>
+    <td>string</td>
+    <td></td>
+    <td>Sender of the email</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>to</code></td>
+    <td>string[]</td>
+    <td></td>
+    <td>Array of recipient who are considered <b>to</b> in the email</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>cc</code></td>
+    <td>string[]</td>
+    <td></td>
+    <td>Array of recipient who are considered <b>cc</b> in the email</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>bcc</code></td>
+    <td>string[]</td>
+    <td></td>
+    <td>Array of recipient who are considered <b>bcc</b> in the email</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>members</code></td>
+    <td>string[]</td>
+    <td></td>
+    <td>Array of all emails contained in the email, thus the <b>from</b>, <b>to</b>, <b>cc</b> and <b>bcc</b> in the email for reasearch purposes</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>conversationId</code></td>
+    <td>string</td>
+    <td>Outlook Id</td>
+    <td>The Id of the conversation provided by Outlook to group emails by their conversation</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>hasAttachements</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>If the email has attachments or not</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>importance</code></td>
+    <td>string</td>
+    <td><code>low</code>, <code>normal</code> or <code>high</code></td>
+    <td>If the email has attachments or not</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>sendDateTime</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Time since 1970 until the email was sent in milliseconds</td>
+    <td>Yes</td>
+  </tr>
+</table>
+
+### Exemple
+<pre>
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "domain": "my.company.domain.com",
+  "outlookId": "AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
+  "subject": "Super email from your colleague"
+  "from": "your.colleague@your.company.domain.com
+  "to": "
+  "cc": "
+  "bcc": "
+  "members": "
+  "conversationId": "
+  "hasAttachements": "
+  "importance": "
+  "sendDateTime": "
+</pre>
 
 ## Event Object
 ### Description
