@@ -435,13 +435,6 @@ It was acquired in order to acquire all the information needed for the app to sh
     <td>No</td>
   </tr>
   <tr>
-    <td><code>jobTitle</code></td>
-    <td>string</td>
-    <td>64 characters max</td>
-    <td>The position of the user in the organization</td>
-    <td>No</td>
-  </tr>
-  <tr>
     <td><code>isActivated</code></td>
     <td>boolean</td>
     <td></td>
