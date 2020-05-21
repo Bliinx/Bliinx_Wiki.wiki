@@ -472,15 +472,22 @@ It was acquired in order to acquire all the information needed for the app to sh
   <tr>
     <td><code>firstname</code></td>
     <td>string</td>
-    <td>64 characters max</td>
+    <td>32 characters max</td>
     <td>The firstname of said contact</td>
     <td>No</td>
   </tr>
   <tr>
     <td><code>lastname</code></td>
     <td>string</td>
-    <td>64 characters max</td>
+    <td>32 characters max</td>
     <td>The lastname of said contact</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>fullname_readonly</code></td>
+    <td>string</td>
+    <td>64 characters max</td>
+    <td>The fullname of the user, should not be modified by the user and should only be used for display and for backend search queries</td>
     <td>No</td>
   </tr>
   <tr>
@@ -527,6 +534,7 @@ It was acquired in order to acquire all the information needed for the app to sh
   "domain": "my.company.domain.com",
   "firstname": "Jean",
   "lastname": "Attoyan",
+  "fullname_readonly": "Jean Attoyan",
   "emailAddress": "jean.attoyan@my.company.domain.com"
   "jobTitle": "CEO",
   "isActivated": true,
