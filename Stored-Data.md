@@ -373,6 +373,69 @@ We get it to synchronize any new events, or past events if the company decides t
 </pre>
 
 
+## Mailbox Object
+### Description
+This data is used to track the different times of synchronization (earliest and latest item sync) to ensure that we always have all the required email data of our users.
+
+### Where was it acquired
+Builtin Bliinx via our own synchronization method, and using the mailbox names/id given by the user's environment.
+
+### Why was it acquired
+We get it to synchronize any new emails, or past emails if the company decides to increase the time frame in which it whiches to have their interactions.
+
+### Data structure
+<table>
+  <tr>
+    <th>Field name</th>
+    <th>Type</th>
+    <th>Limitation</th>
+    <th>Description</th>
+    <th>Is required</th>
+  </tr>
+  <tr>
+    <td><code>id</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier for the mailbox in Bliinx</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>name</code></td>
+    <td>string</td>
+    <td><code>inbox</code>, <code>sent</code> or <code>archived</code></td>
+    <td>One of the three different possible mailbox</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>earliestEmailSync</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Amount of milliseconds since 1970 until the first email sync in the targeted mailbox</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>usersSubscribed</code></td>
+    <td>string[]</td>
+    <td>Size or array > 0</td>
+    <td><code>id</code> of users that have access to said mailbox for the synchronization</td>
+    <td>Yes</td>
+  </tr>
+</table>
+
+### Exemple
+<pre>
+{
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "name": "inbox",
+  "earliestEmailSync": 800596800000,
+  "usersSubscribed": [
+    "456e4567-e89b-12d3-a456-426652340000",
+    "789e4567-e89b-12d3-a456-426652340000"
+  ]
+}
+</pre>
+
+
 ## User Object
 ### Description
 The users are the member of an organization that used a Bliinx subscription.
@@ -439,48 +502,6 @@ It was acquired in order to acquire all the information needed for the app to sh
     <td>boolean</td>
     <td></td>
     <td>If the user has logged in or not (<code>true</code> if he has, <code>false</code> if he didn't)</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td><code>timestamp_sync_inbox_earliest</code></td>
-    <td>number</td>
-    <td></td>
-    <td>Date of the earliest item we synchronize in the user's inbox since 1970.</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td><code>timestamp_sync_inbox_latest</code></td>
-    <td>number</td>
-    <td></td>
-    <td>Date of the latest item we synchronize in the user's inbox since 1970.</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td><code>timestamp_sync_sent_earliest</code></td>
-    <td>number</td>
-    <td></td>
-    <td>Date of the earliest item we synchronize in the user's sent emails since 1970.</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td><code>timestamp_sync_sent_latest</code></td>
-    <td>number</td>
-    <td></td>
-    <td>Date of the latest item we synchronize in the user's sent emails since 1970.</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td><code>timestamp_sync_calendar_earliest</code></td>
-    <td>number</td>
-    <td></td>
-    <td>Date of the earliest item we synchronize in the user's calendar since 1970.</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td><code>timestamp_sync_calendar_latest</code></td>
-    <td>number</td>
-    <td></td>
-    <td>Date of the latest item we synchronize in the user's calendar since 1970.</td>
     <td>Yes</td>
   </tr>
   <tr>
