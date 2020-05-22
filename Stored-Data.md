@@ -693,7 +693,7 @@ It was acquired to show the users interactions and provide business intelligence
     <td><code>importance</code></td>
     <td>string</td>
     <td><code>low</code>, <code>normal</code> or <code>high</code></td>
-    <td>If the email has attachments or not</td>
+    <td>The email importance</td>
     <td>Yes</td>
   </tr>
   <tr>
@@ -728,7 +728,7 @@ It was acquired to show the users interactions and provide business intelligence
     "your.second.colleague@your.company.domain.com",
     "your.first.client@client.company.domain.com",
     "your.second.client@client.company.domain.com"
-  ]
+  ],
   "conversationId": "BBMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
   "hasAttachements": true,
   "importance": "high",
@@ -738,7 +738,121 @@ It was acquired to show the users interactions and provide business intelligence
 
 ## Event Object
 ### Description
+The email object contains all the required information to provide the user with the interaction information without providing too much information.
+
 ### Where was it acquired
+From the organization Outlook Exchange of the users that logged in at least once.
+
 ### Why was it acquired
+It was acquired to show the users interactions and provide business intelligence for the company
+
 ### Data structure
+<table>
+  <tr>
+    <th>Field name</th>
+    <th>Type</th>
+    <th>Limitation</th>
+    <th>Description</th>
+    <th>Is required</th>
+  </tr>
+  <tr>
+    <td><code>id</code></td>
+    <td>string</td>
+    <td>8-4-4-4-12</td>
+    <td>The global unique identifier for the email</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>domain</code></td>
+    <td>string</td>
+    <td>64 char</td>
+    <td>The domain to which the conversation belongs</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>outlookId</code></td>
+    <td>string</td>
+    <td>Outlook Id</td>
+    <td>The id of the email in outlook</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>organizer</code></td>
+    <td>string[]</td>
+    <td>size > 0</td>
+    <td>The list of email in the given meeting</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>attendees</code></td>
+    <td>string[]</td>
+    <td>size > 0</td>
+    <td>The list of email in the given meeting</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>members</code></td>
+    <td>string[]</td>
+    <td>size > 0</td>
+    <td>The list of email in the given meeting</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>hasAttachments</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>Tells if the event contains an attachment</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>isAllDay</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>If the event lasts all day</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>isCancelled</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>If the event was cancelled</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>isOnlineMeeting</code></td>
+    <td>boolean</td>
+    <td></td>
+    <td>If the event is an online meeting</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>importance</code></td>
+    <td>string</td>
+    <td><code>low</code>, <code>normal</code> or <code>high</code></td>
+    <td>The event importance</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>startDateTime</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Time since 1970 until the start of the meeting in milliseconds</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>endDateTime</code></td>
+    <td>number</td>
+    <td></td>
+    <td>Time since 1970 until the start of the meeting in milliseconds</td>
+    <td>Yes</td>
+  </tr>
+</table>
+
 ### Exemple
+<pre>
+{
+  "id": "123e4567-e89b-12d3-a456-426652340000",
+  "domain": "my.company.domain.com",
+  "outlookId": "AAMkAGYzMjUxMDVhLWZiN2UtNDFhZS1hNGIzLTgxNWM1NWRhOTg5ZQBGAAAAAAAb8huMcDF0TLbNxRV5gbzsBwDfcktLeq_1SrToW8CxgT52AAAAAAEGAADfcktLeq_1SrToW8CxgT52AAAAABHkAAA=",
+}
+</pre>
