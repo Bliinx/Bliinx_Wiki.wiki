@@ -833,11 +833,39 @@ It was acquired to show the users interactions and provide business intelligence
     <td>Yes</td>
   </tr>
   <tr>
-    <td><code>recurrence</code></td>
+    <td><code>recurrenceType</code></td>
     <td>string</td>
-    <td></td>
-    <td>CHUCK</td>
+    <td><code>daily</code>, <code>weekly</code>, <code>absoluteMonthly</code>, <code>relativeMonthly</code>, <code>absoluteYearly</code>, <code>relativeYearly</code></td>
+    <td>The type of recurrence of the event. The difference between absolute and relative, is if the event happens on a given date every recurrence (15th day of every month for an absolute exemple) or on a possibly changing date (second friday of every month for exemple)</td>
     <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>recurrenceRangeType</code></td>
+    <td>string</td>
+    <td><code>numbered</code>, <code>endDate</code> or <code>noEnd</code></td>
+    <td>The type of range of the recurrence</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>recurrenceRangeStart</code></td>
+    <td>number</td>
+    <td></td>
+    <td>The starting of the recurrence range since 1970 in milliseconds</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>recurrenceRangeEnd</code></td>
+    <td>number</td>
+    <td></td>
+    <td>The ending of the recurrence range since 1970 in milliseconds. Depends on the <code>recurrenceRangeType</code>.</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><code>recurrenceRangeNumber</code></td>
+    <td>number</td>
+    <td></td>
+    <td>The amount of recurrence of the event. Depends on the <code>recurrenceRangeType</code>.</td>
+    <td>No</td>
   </tr>
   <tr>
     <td><code>locationName</code></td>
