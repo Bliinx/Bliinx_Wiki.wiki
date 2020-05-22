@@ -833,6 +833,20 @@ It was acquired to show the users interactions and provide business intelligence
     <td>Yes</td>
   </tr>
   <tr>
+    <td><code>recurrence</code></td>
+    <td>string</td>
+    <td></td>
+    <td>CHUCK</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><code>locationName</code></td>
+    <td>string</td>
+    <td>64 char</td>
+    <td>Name of the location where the event will take place</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
     <td><code>startDateTime</code></td>
     <td>number</td>
     <td></td>
