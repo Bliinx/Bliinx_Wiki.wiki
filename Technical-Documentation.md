@@ -12,6 +12,7 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Stack">Database Stack</a></th>
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Stored-Data">Stored Data</a></th>
     <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Security">Database Security</a></th>
+    <th><a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Good-Practises">Good Practises</a></th>
   </tr>
   <tr>
     <td>
@@ -35,6 +36,13 @@ Welcome to our <b>Bliinx Technical Documentation</b>. Here you can find more in-
         </a>
       </p>
     </td>
+    <td>
+      <p align="center">
+        <a href="https://github.com/Bliinx/Bliinx_Wiki/wiki/Database-Security">
+          <img width="150" height="150" src="https://img.icons8.com/clouds/300/000000/signpost.png">
+        </a>
+      </p>
+    </td>
   </tr>
   <tr>
     <td>
@@ -50,6 +58,11 @@ For any information about the data we stored (under construction)
     <td>
       <p align="center">
 The security that ensure your data's safety (under construction)
+      <p align="center">
+    </td>
+    <td>
+      <p align="center">
+Technical Guidelines followed by the Bliinx Team  (under construction)
       <p align="center">
     </td>
   </tr>
