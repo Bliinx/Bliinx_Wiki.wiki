@@ -22,7 +22,7 @@ e.g .: version SPRINT-01-rc1 after fix some bugs the new version is SPRINT-01-rc
 1. When a critical bug in a production version must be resolved immediately, a hotfix branch may be branched off from the corresponding tag on the master branch that marks the production version.
 2. Don’t forget to bump the version number after branching off!. *e.g: master version: 1.0.0 - hotfix version: 1.0.1*
 3. When finished, the bugfix needs to be merged back into master, but also needs to be merged back into develop, in order to safeguard that the bugfix is included in the next release as well. This is completely similar to how release branches are finished.
-4. Branching naming convention for fixes is *fix/JIRA-ID - e.g.: fix/SEC-1234* 
+4. Branching naming convention for fixes is *fix/JIRA-ID - e.g.: fix/BOA-1234* 
 
 ### Git commits
 Make sure to add a descriptive message when committing changes. Messages should include JIRA-ID and a description of the change introduced.
