@@ -72,7 +72,6 @@ const BASE_API_URL = `${environment.assets.groups}?platform=outlook`;
 ```
 
 
-
 ## API refactoring
 
 * In all the APIS services there are a lot of methods doing a call for authentification and after that doing the api call. Get token authentification should be separated from all service in order that we will have a class that we have the auth strategy of all our code. This could be doit with the httpClient from Angular and httpInterceptor, or we could create abstracts service.
@@ -93,9 +92,14 @@ firstFunction(args, function() {
 
 ## Components refactoring
 
-* We should have a smaller component that we can reuse
-* NgIf or another condition binding should be easy to read dont should depend more than one condition
-* Input and Output should describe the action into the component, no "sendInfoToParent"
+* We should have a smaller component that we can reuse (filterComponent is huge)
+* NgIf or another condition binding should be easy to read don't should to depend more than one condition
+* Input and Output should describe the action into the component, for instance remplace "sendInfoToParent" for "onCloseEmail"
+* We need to have classes whit single responsibility (there are a lot of place where we are mapping date time, could we use moment?)
+* Use Angular convention (add all interfaces to component depending on which life cycle we use, all components should finish with the word Component)
+
+
+
 
 
 ## Miscellaneous Errors
